@@ -1,3 +1,84 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# LeVo Song Generator: Local AI Songs With Vocals and Lyrics
+
+**The SECourses app for Tencent's SongGeneration v2 Large model: write lyrics, choose a style and get a full song on your own GPU, from 12 GB of VRAM with Int8.**
+
+<a href="https://www.patreon.com/posts/135592123"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="LeVo Song Generator: 1-Click Local Music App With Batch Features"></a>
+<a href="https://furkangozukara.com/apps/levo-song-generator-1-click-local-music-app-with-batch-features/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=t_uJ50LZVss"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[LeVo Song Generator: 1-Click Local Music App With Batch Features](https://www.patreon.com/posts/135592123)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [xzm2004260/SongGeneration](https://github.com/xzm2004260/SongGeneration)
+
+LeVo is the song model of Tencent AI Lab, published as SongGeneration. It writes vocals and backing music together from lyrics with section tags such as `[verse]` and `[chorus]`, and it can follow a reference voice of up to 10 seconds.
+
+SECourses built a Windows app around it with ready presets, batch work and lower memory use. The Patreon installer downloads this repository and the models, and the video below plays a complete song made with the app.
+
+## What you get
+
+- 20 ready presets, your own saved presets, and one button that makes the same song with every preset
+- Mixed song, vocals only, music only, or vocals and music as separate files
+- Batch processing and several versions per prompt
+- Int8 option written by SECourses: a 180 second song needs as little as 12 GB of VRAM
+- Automatic VRAM settings, plus block swapping for cards that still run out of memory
+- Checker for song structure tags and a length slider that the model follows
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=t_uJ50LZVss"><img src="https://img.youtube.com/vi/t_uJ50LZVss/maxresdefault.jpg" width="100%" alt="The Best Open-Source AI Song Generator? LeVo 2 With Vocals and Lyrics, Installed in 1 Click"></a><br><a href="https://www.youtube.com/watch?v=t_uJ50LZVss"><b>The Best Open-Source AI Song Generator? LeVo 2 With Vocals and Lyrics, Installed in 1 Click</b></a><br><a href="https://furkangozukara.com/videos/this-whole-song-was-made-by-ai-on-my-pc-levo-2-song-generator-with/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [LeVo Song Generator: 1-Click Local Music App With Batch Features](https://furkangozukara.com/apps/levo-song-generator-1-click-local-music-app-with-batch-features/): SECourses LeVo Song Generator makes full songs locally at almost Suno AI Music level; with Int8 a 180-second song needs as low as 12 GB VRAM.
+- [AI Music & Song Generation Tutorials: ACE-Step, LeVo and More](https://furkangozukara.com/playlists/music-and-song-generation-ai-models/): Make full songs with vocals and lyrics using local AI music generators on your own PC.
+- [Local AI Music Generator: Full Songs With ACE-Step 1.5 XL](https://furkangozukara.com/guides/ai-music-generator-local/): Run ACE-Step 1.5 XL as a local AI music generator: install by GPU size, make and edit a 3-minute song, and see our RTX 5090 and capped 4 to 16 GB tests.
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ACE-Step 1.5 XL Premium: Music & Song Generator With 1-Click Install](https://www.patreon.com/posts/157675060)**: ACE-Step 1.5 XL Premium generates full songs locally with the Turbo, SFT and Base models; the V8 INT8 update makes SFT and Base songs up to 1.9x faster. ([guide](https://furkangozukara.com/apps/ace-step-1-5-xl-premium-music-song-generator-with-1-click-install/))
+- **[MMAudio 1-Click Installers: Generate Audio for Any Video](https://www.patreon.com/posts/117990364)**: MMAudio generates matching sound for any video, amazing for AI generated videos and games; V12 uses CUDA 12.9, Torch 2.8 and Flash Attention. ([guide](https://furkangozukara.com/apps/mmaudio-1-click-installers-generate-audio-for-any-video/))
+- **[RVC WebUI Premium: 1-Click Voice Conversion and Training App](https://www.patreon.com/posts/149104996)**: RVC WebUI Premium converts and trains voices, with real-time microphone voice changing, voice merging and batch folder processing, using under 4 GB VRAM. ([guide](https://furkangozukara.com/apps/rvc-webui-premium-1-click-voice-conversion-and-training-app/))
+
+## ❓ Questions and answers
+
+**How do I install the LeVo song generator on Windows?**
+
+Download the zip from the [LeVo Song Generator post on Patreon](https://www.patreon.com/posts/135592123), extract it and run `Windows_Install_and_Update.bat`. It installs the app and downloads the models. Then start `Windows_Start_App.bat`.
+
+**How much VRAM does SongGeneration v2 Large need?**
+
+With the Int8 option a song of 180 seconds takes as little as 12 GB. Shorter songs need less.
+
+**Can LeVo keep the same singer in several songs?**
+
+Upload a reference recording of the voice, up to 10 seconds long, and use it for each song.
+
+**Should I use LeVo or ACE-Step?**
+
+Both make songs with vocals on your own PC. The newer [ACE-Step 1.5 XL app](https://www.patreon.com/posts/157675060) also remixes and repaints songs and has presets for GPUs from 4 GB.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # SECourses LeVo Song Generator - This is the Very Best local Song generator APP - I can say almost level of Suno AI Music - We have so many batch feature
 
 ## App Download Link : https://www.patreon.com/posts/135592123
